@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+*.egg-info/
+
+# Tool output files
+*_analysis.png
+*_data.csv
+*_summary.csv
+
+# macOS
+.DS_Store
+
+# Image data (bring your own)
+*.tif
+*.tiff
